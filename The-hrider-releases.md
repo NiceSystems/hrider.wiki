@@ -4,7 +4,7 @@
 
 ----
 # Download
-* 1.0.0.0 - initial release
+* **1.0.0.0** - initial release
 
 # News
 ### 9 December, 2012: Release 1.0.0.0 available
