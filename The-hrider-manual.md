@@ -42,12 +42,16 @@ The application supports the following functionality:
 * _Filter tables_ - write any word in the text box on the right side of the 'Tables' label.
 * Tables management toolbar
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
-  * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The add new table dialog will be shown:
+  * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The 'Add new table' dialog will be shown:
 
     ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addTable.png)
 
     Provide a table name and column family and then click 'OK'.
-  * ![Delete table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete-table.png) - 
-  * ![Truncate table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/truncate-table.png) - 
-  * ![Copy table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-copy.png) - 
-  * ![Paste table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-paste.png) - 
+  * ![Delete table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete-table.png) - click on this button to delete selected tables from the cluster.
+  * ![Truncate table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/truncate-table.png) - click on this button to truncate selected tables.
+  * ![Copy table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-copy.png) - click on this button to copy selected table to the clipboard.
+  * ![Paste table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-paste.png) - click on this button to paste table from the clipboard.
+* Columns management toolbar
+  * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
+  * ![Unselect rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/unselect.png) - click on this button to uncheck all columns except the 'key'.
+* Data population 
