@@ -3,10 +3,10 @@
 The h-rider is a user interface application created to provide an easier way to view or edit the data saved in the distributed database that supports structured data storage for large tables [HBase™](http://hbase.apache.org/)
 ## Getting started
 To get started, begin here:
-##### 1. Learn about h-rider by reading the [manual] (https://github.com/NiceSystems/hrider/wiki/The-hrider-manual).
-##### 2. Download h-rider from the [release page] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases).
+##### 1. [Learn about] (https://github.com/NiceSystems/hrider/wiki/The-hrider-manual) h-rider by reading the manual.
+##### 2. [Download] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases) h-rider from the release page.
 ## Download
 Please head to the [releases] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases) page to download a release of h-rider.
 ## News
 ### 9 December, 2012: Release 1.0.0.0 available
-The initial release of the h-rider is now available at [release page] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases).
+The initial release of the h-rider is now available at [releases] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases) page.
