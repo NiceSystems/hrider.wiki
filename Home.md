@@ -6,4 +6,5 @@ To get started, begin here:
 ##### 1. [Learn about h-rider by reading the manual] (https://github.com/NiceSystems/hrider/wiki/The-hrider-manual).
 ##### 2. [Download h-rider from the release page] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases).
 ## Download
+Please head to the [releases] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases) page to download a release of h-rider.
 ## News
