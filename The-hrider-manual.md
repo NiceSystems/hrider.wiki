@@ -44,4 +44,4 @@ The application supports the following functionality:
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
   * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The add new table dialog will be shown:
 
-* ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/addTable.png)
+* ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addTable.png)
