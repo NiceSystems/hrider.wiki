@@ -80,11 +80,14 @@ The application supports the following functionality:
 
     **Note: it is important to select the correct type for the keys (if they are not empty) and the word in order for the scan to succeed. The default type is 'String'.**
 * _Pagination_
-  * Page size
+  * Batch size - provide the size of the batch. The default is 100 rows.
   * ![Prev](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/prev.png) - click on this button to populate previously loaded batch of rows.
   * ![Next](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/next.png) - click on this button to populate next batch of rows.
 * _Rows management toolbar_
-  * ![Add row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add.png) - 
+  * ![Add row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add.png) - click on this button to add a new row. The 'Add new row' dialog will be shown:
+
+  ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addTable.png)
+
   * ![Delete row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete.png) - 
   * ![Copy row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/copy.png) - 
   * ![Paste row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/paste.png) - 
