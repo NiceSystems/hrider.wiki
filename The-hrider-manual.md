@@ -1,7 +1,7 @@
 ## Overview
 The h-rider is a user interface application created to provide an easier way to view or edit the data saved in the [HBase™](http://hbase.apache.org/) - the distributed database.
 
-### Features
+## Features
 * Connect to multiple hbase clusters
 * Tables manipulation
   * Add/Remove/Truncate/View table.
@@ -25,7 +25,7 @@ The h-rider is a user interface application created to provide an easier way to 
   * XML
 * Scan
 
-### Connect to the hbase cluster
+## Connect to the hbase cluster
 1. Double click on the jar file. The following window will popup:
 
    ![Connect to cluster](https://raw.github.com/NiceSystems/hrider/master/documentation/images/connect.png)
@@ -33,7 +33,7 @@ The h-rider is a user interface application created to provide an easier way to 
    
   **Note: If your machine can connect to the hbase cluster only by using IP address you need to add mapping of all cluster nodes to your hosts file, otherwise the tool will fail to connect to the hbase administration.**
 
-### Functionality
+## Functionality
 The application supports the following functionality:
 
 ![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/h-rider.png)
