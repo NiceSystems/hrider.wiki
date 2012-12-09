@@ -17,7 +17,9 @@ The application supports the following functionality:
 
 ![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/h-rider.png)
 
-1. Connect to hbase cluster - click on the link to open a connection dialog.
-2. Filter tables - write a word to filter tables that does not contain it.
-3. Tables management toolbar
+* Connect to hbase cluster - click on the link to open a connection dialog.
+* Filter tables - write any word in the text box on the right side of the 'Tables' label.
+* Select a table - when a table is selected a list of columns is populated to the columns table:
+![Columnns](https://raw.github.com/NiceSystems/hrider/master/documentation/images/columns.png)
+* Tables management toolbar
    * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
