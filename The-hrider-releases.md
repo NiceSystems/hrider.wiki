@@ -1,4 +1,4 @@
-## [Download] (#Download)
-## News
+* [Download] (#Download)
+* News
 ---
 # Download
