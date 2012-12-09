@@ -100,7 +100,7 @@ The application supports the following functionality:
 
   * Special data types
 
-    All special data types only support data saved in the hbase as a 'String' converted to a byte array.
+     All special data types only support data saved in the hbase as a 'String' converted to a byte array.
      * DateTime - the DateTime format used by default is ‘yyyy-MM-dd HH:mm:ss.SSS’. To replace the default format the following property ‘global.dateFormat=YOUR_DATE_FORMAT’ should be added to the ‘config.properties’ file.
 
      ![Date editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/dateEditor.png)
