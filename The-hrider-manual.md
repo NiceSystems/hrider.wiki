@@ -15,9 +15,9 @@ If the connection was successful the following window will popup:
 ### Functionality
 The application supports the following functionality:
 
-![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/window.png)
+![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/h-rider.png)
 
 1. Connect to hbase cluster - click on the link to open a connection dialog.
 2. Filter tables - write a word to filter tables that does not contain it.
 3. Tables management toolbar
-   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) Refresh - click on this button to reload a list of tables.
+   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
