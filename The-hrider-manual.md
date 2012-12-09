@@ -12,15 +12,20 @@ If the connection was successful the following window will popup:
 
 ![First time load](https://raw.github.com/NiceSystems/hrider/master/documentation/images/firstLoad.png)
       
+### Features
+* Connect to multiple hbase clusters
+* Tables manipulation
+  * Add/Remove/Truncate/View table.
+  * Copy/Paste table on the same cluster or between clusters.
+**Note: the copy/paste operation is performed by coping row by row so coping large tables can take a lot of time.**
+* Rows manipulation
+
 ### Functionality
 The application supports the following functionality:
 
 ![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/h-rider.png)
 
-* Connect to hbase cluster - click on the link to open a connection dialog.
-* Filter tables - write any word in the text box on the right side of the 'Tables' label.
-* Select a table - when a table is selected a list of columns is populated to the columns table:
-
-![Columnns](https://raw.github.com/NiceSystems/hrider/master/documentation/images/columns.png)
+* _Connect to a cluster_ - click on the link to open a connection dialog.
+* _Filter tables_ - write any word in the text box on the right side of the 'Tables' label.
 * Tables management toolbar
    * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
