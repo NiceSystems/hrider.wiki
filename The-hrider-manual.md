@@ -86,9 +86,9 @@ The application supports the following functionality:
 * _Rows management toolbar_
   * ![Add row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add.png) - click on this button to add a new row. The 'Add new row' dialog will be shown:
 
-  ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addTable.png)
+  ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addRow.png)
 
-  * ![Delete row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete.png) - 
-  * ![Copy row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/copy.png) - 
-  * ![Paste row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/paste.png) - 
-  * ![Save row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/save.png) - 
+  * ![Delete row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete.png) - click on this button to delete selected rows.
+  * ![Copy row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/copy.png) - click on this button to copy selected rows to the clipboard.
+  * ![Paste row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/paste.png) - click on this button to paste rows from the clipboard.
+  * ![Save row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/save.png) - click on this button to save the changes to the hbase table.
