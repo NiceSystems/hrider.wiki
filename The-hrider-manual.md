@@ -12,5 +12,11 @@ If the connection was successful the following window will popup:
 
 ![First time load](https://raw.github.com/NiceSystems/hrider/master/documentation/images/firstLoad.png)
       
-### Features
-The application supports the following features:
+### Functionality
+The application supports the following functionality:
+
+![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/window.png)
+
+1. Connect to hbase cluster
+
+2. Filter tables - 
