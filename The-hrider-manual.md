@@ -99,14 +99,15 @@ The application supports the following functionality:
   ![Column Types](https://raw.github.com/NiceSystems/hrider/master/documentation/images/columnTypes.png)
 
   * Special data types
-     * DateTime
+    All special data types only support data saved in the hbase as a 'String' converted to a byte array.
+     * DateTime - the DateTime format used by default is ‘yyyy-MM-dd HH:mm:ss.SSS’. To replace the default format the following property ‘global.dateFormat=YOUR_DATE_FORMAT’ should be added to the ‘config.properties’ file.
 
      ![Date editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/dateEditor.png)
 
-     * Json
+     * Json - is primarily used for presentation purpose.
 
      ![Json editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/jsonEditor.png)
 
-     * Xml
+     * Xml - is primarily used for presentation purpose.
 
      ![Xml editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/xmlEditor.png)
