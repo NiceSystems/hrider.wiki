@@ -1,5 +1,5 @@
 ## What is h-rider?
-The h-rider is a user interface application created to provide an easier way to view or edit the data saved in the distributed database that supports structured data storage for large tables [HBase™](http://hbase.apache.org/)
+The h-rider is a UI application created to provide an easier way to view or manipulate the data saved in the distributed database - [HBase™](http://hbase.apache.org/) - that supports structured data storage for large tables.
 ## Getting started
 To get started, begin here:
 
