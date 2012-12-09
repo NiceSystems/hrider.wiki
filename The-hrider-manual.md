@@ -5,6 +5,7 @@ The h-rider is a user interface application created to provide an easier way to 
 
    ![Connect to cluster](https://raw.github.com/NiceSystems/hrider/master/documentation/images/connect.png)
 2. Write the host name or IP address of the hbase master node and click 'Connect'.
-   **Note: If your machine can connect to the hbase cluster only by using IP address you need to add mapping of all cluster nodes to your hosts file, otherwise the tool will fail to connect to hbase administration.**
+   
+**Note: If your machine can connect to the hbase cluster only by using IP address you need to add mapping of all cluster nodes to your hosts file, otherwise the tool will fail to connect to hbase administration.**
       
 ### See the content of the table
