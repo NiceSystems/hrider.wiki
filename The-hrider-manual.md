@@ -99,15 +99,14 @@ The application supports the following functionality:
   ![Column Types](https://raw.github.com/NiceSystems/hrider/master/documentation/images/columnTypes.png)
 
   * Special data types
-    * DateTime
+     * DateTime
 
-    ![Date editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/dateEditor.png)
+     ![Date editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/dateEditor.png)
 
-    * Json
+     * Json
 
-    ![Json editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/jsonEditor.png)
+     ![Json editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/jsonEditor.png)
 
-    * Xml
+     * Xml
 
-    ![Xml editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/xmlEditor.png)
-
+     ![Xml editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/xmlEditor.png)
