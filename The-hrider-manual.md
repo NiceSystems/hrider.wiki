@@ -92,6 +92,8 @@ The application supports the following functionality:
   * ![Copy row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/copy.png) - click on this button to copy selected rows to the clipboard.
   * ![Paste row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/paste.png) - click on this button to paste rows from the clipboard.
   * ![Save row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/save.png) - click on this button to save the changes to the hbase table.
+
+  **Note: it is important to select correct data type for the updated columns before the changes are saved into the hbase table otherwise the application that uses the data will probalby fail to load it.** 
 * Data Types
 
   All data in the hbase is saved as a byte array. In order to represent the data correctly the actual data type must be chosen.
