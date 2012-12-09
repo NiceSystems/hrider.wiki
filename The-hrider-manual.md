@@ -3,6 +3,6 @@ The h-rider is a user interface application created to provide an easier way to 
 ### Connect to the hbase cluster
 1. Double click on the jar file.
    The following window will pop up:
-   ![Connect to cluster](https://github.com/NiceSystems/hrider/tree/master/src/main/resources/images/add.png)
+   ![Connect to cluster](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add.png)
       
 ### See the content of the table
