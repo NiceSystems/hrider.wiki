@@ -17,5 +17,7 @@ The application supports the following functionality:
 
 ![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/window.png)
 
-1. Connect to hbase cluster
-2. Filter tables - 
+1. Connect to hbase cluster - click on the link to open a connection dialog.
+2. Filter tables - write a word to filter tables that does not contain it.
+3. Tables management toolbar
+   * Refresh - click on this button to reload a list of tables.
