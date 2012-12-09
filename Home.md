@@ -8,3 +8,5 @@ To get started, begin here:
 ## Download
 Please head to the [releases] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases) page to download a release of h-rider.
 ## News
+### 9 December, 2012: Release 1.0.0.0 available
+The initial release of the h-rider is now available.
