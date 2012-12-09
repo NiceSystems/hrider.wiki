@@ -20,9 +20,9 @@ The h-rider is a user interface application created to provide an easier way to 
   * Double
   * Boolean
   * Short
-  * Date
-  * JSON
-  * XML
+  * DateTime
+  * Json
+  * Xml
 * Scan
 
 ## Connect to the hbase cluster
@@ -86,9 +86,27 @@ The application supports the following functionality:
 * _Rows management toolbar_
   * ![Add row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add.png) - click on this button to add a new row. The 'Add new row' dialog will be shown:
 
-  ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addRow.png)
+  ![Add row dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addRow.png)
 
   * ![Delete row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete.png) - click on this button to delete selected rows.
   * ![Copy row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/copy.png) - click on this button to copy selected rows to the clipboard.
   * ![Paste row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/paste.png) - click on this button to paste rows from the clipboard.
   * ![Save row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/save.png) - click on this button to save the changes to the hbase table.
+* Data Types
+  All data in the hbase is saved as a byte array. In order to represent the data correctly the actual data type must be chosen.
+
+  ![Column Types](https://raw.github.com/NiceSystems/hrider/master/documentation/images/columnTypes.png)
+
+  * Special data types
+    * DateTime
+
+    ![Date editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/dateEditor.png)
+
+    * Json
+
+    ![Json editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/jsonEditor.png)
+
+    * Xml
+
+    ![Xml editor](https://raw.github.com/NiceSystems/hrider/master/documentation/images/xmlEditor.png)
+
