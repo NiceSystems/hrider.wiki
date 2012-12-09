@@ -1,5 +1,17 @@
 ## Overview
 The h-rider is a user interface application created to provide an easier way to view or edit the data saved in the [HBase™](http://hbase.apache.org/) - the distributed database.
+
+### Features
+* Connect to multiple hbase clusters
+* Tables manipulation
+  * Add/Remove/Truncate/View table.
+  * Copy/Paste table on the same cluster or between clusters.
+
+**Note: the copy/paste operation is performed by coping row by row so coping large tables can take a lot of time.**
+* Rows manipulation
+  * Add/Remove/Edit/View rows
+  * Copy/Paste rows between tables from same or different clusters.
+
 ### Connect to the hbase cluster
 1. Double click on the jar file. The following window will popup:
 
@@ -11,14 +23,6 @@ The h-rider is a user interface application created to provide an easier way to 
 If the connection was successful the following window will popup:
 
 ![First time load](https://raw.github.com/NiceSystems/hrider/master/documentation/images/firstLoad.png)
-      
-### Features
-* Connect to multiple hbase clusters
-* Tables manipulation
-  * Add/Remove/Truncate/View table.
-  * Copy/Paste table on the same cluster or between clusters.
-**Note: the copy/paste operation is performed by coping row by row so coping large tables can take a lot of time.**
-* Rows manipulation
 
 ### Functionality
 The application supports the following functionality:
