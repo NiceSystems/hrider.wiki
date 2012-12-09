@@ -8,4 +8,6 @@ The h-rider is a user interface application created to provide an easier way to 
    
 **Note: If your machine can connect to the hbase cluster only by using IP address you need to add mapping of all cluster nodes to your hosts file, otherwise the tool will fail to connect to the hbase administration.**
       
-### See the content of the table
+### Features
+The application supports the following features:
+
