@@ -40,7 +40,7 @@ The application supports the following functionality:
 
 * _Connect to a cluster_ - click on the link to open a connection dialog.
 * _Filter tables_ - write any word in the text box on the right side of the 'Tables' label.
-* Tables management toolbar
+* _Tables management toolbar_
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
   * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The 'Add new table' dialog will be shown:
 
@@ -51,7 +51,11 @@ The application supports the following functionality:
   * ![Truncate table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/truncate-table.png) - click on this button to truncate selected tables.
   * ![Copy table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-copy.png) - click on this button to copy selected table to the clipboard.
   * ![Paste table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-paste.png) - click on this button to paste table from the clipboard.
-* Columns management toolbar
+* _Columns management toolbar_
   * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
   * ![Unselect rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/unselect.png) - click on this button to uncheck all columns except the 'key'.
-* Data population 
+* _Data population_ 
+  * ![Populate rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/populate.png) - click on this button to populate the rows with the checked columns.
+  * ![Scan rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/search.png) - click on this button to perform a scan on the selected table. The 'Search' dialog will be open:
+
+    ![Search dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/scan.png)
