@@ -24,7 +24,6 @@ The h-rider is a user interface application created to provide an easier way to 
   * JSON
   * XML
 * Scan
-* Persistency
 
 ### Connect to the hbase cluster
 1. Double click on the jar file. The following window will popup:
@@ -42,4 +41,7 @@ The application supports the following functionality:
 * _Connect to a cluster_ - click on the link to open a connection dialog.
 * _Filter tables_ - write any word in the text box on the right side of the 'Tables' label.
 * Tables management toolbar
-   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
+  * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
+  * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The add new table dialog will be shown:
+
+* ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/addTable.png)
