@@ -7,7 +7,7 @@ The h-rider is a user interface application created to provide an easier way to 
   * Add/Remove/Truncate/View table.
   * Copy/Paste table on the same cluster or between clusters.
 
-**Note: the copy/paste operation is performed by coping row by row so coping large tables can take a lot of time.**
+  **Note: the copy/paste operation is performed by coping row by row so coping large tables can take a lot of time.**
 * Rows manipulation
   * Add/Remove/Edit/View rows
   * Copy/Paste rows between tables from same or different clusters.
@@ -19,10 +19,6 @@ The h-rider is a user interface application created to provide an easier way to 
 2. Write the host name or IP address of the hbase master node, ZooKeeper node and click 'Connect'. Make sure the default ports are correct for your environment.
    
 **Note: If your machine can connect to the hbase cluster only by using IP address you need to add mapping of all cluster nodes to your hosts file, otherwise the tool will fail to connect to the hbase administration.**
-
-If the connection was successful the following window will popup:
-
-![First time load](https://raw.github.com/NiceSystems/hrider/master/documentation/images/firstLoad.png)
 
 ### Functionality
 The application supports the following functionality:
