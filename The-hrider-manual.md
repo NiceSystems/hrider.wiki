@@ -18,5 +18,4 @@ The application supports the following functionality:
 ![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/window.png)
 
 1. Connect to hbase cluster
-
 2. Filter tables - 
