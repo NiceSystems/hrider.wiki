@@ -39,8 +39,8 @@ The application supports the following functionality:
 ![Window](https://raw.github.com/NiceSystems/hrider/master/documentation/images/h-rider.png)
 
 * _Connect to a cluster_ - click on the link to open a connection dialog.
-* _Filter tables_ - write any word in the text box on the right side of the 'Tables' label. Only tables that contains the word will remain in the list.
-* _Filter columns_ - write any word in the text box on the right side of the 'Columns' label. Only columns that contain the word will remain in the table.
+* _Filter tables_ - write any word in the text box on the right side of the 'Tables' label. Only tables that contain the word will remain in the list.
+* _Filter columns_ - write any word in the text box on the right side of the 'Columns' label. Only columns that contain the word will remain in the list.
 * _Tables management toolbar_
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
   * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The 'Add new table' dialog will be shown:
@@ -60,9 +60,20 @@ The application supports the following functionality:
   * ![Scan rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/search.png) - click on this button to perform a scan on the selected table. The 'Search' dialog will be open:
 
     ![Search dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/scan.png)
+    
     Scan options:
-      * Start key
-      * End key
-      * Start date
-      * End date
-      * Query
+      * Start key - the key to start the scan from.
+      * End key - the key to stop the scan on.
+      * Start date - the start date of the date range to use.
+      * End date - the end date of the date range to use.
+      * Query - to scan for a specific word in the specified column
+        * Supported comparison types:
+          * Contains
+          * Starts with
+          * Ends with
+          * Less 
+          * Less or equal
+          * Equal
+          * Not equal
+          * Greater or equal
+          * Greater
