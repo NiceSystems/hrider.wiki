@@ -19,3 +19,5 @@ The initial release of the h-rider is now available at [releases] (https://githu
 ![NICE](http://www.nice.com/sites/all/themes/nice/logo.png) 
 
 [NICE Systems](http://www.nice.com/) (NASDAQ: NICE), is the worldwide leader of intent-based solutions that capture and analyze interactions and transactions, realize intent, and extract and leverage insights to deliver impact in real time.
+## Contributors
+[Igor Cher](http://www.linkedin.com/profile/view?id=16747505&trk=tab_pro)
