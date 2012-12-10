@@ -22,6 +22,8 @@ The initial release of the h-rider is now available at [releases] (https://githu
 ## Contributors
 [Igor Cher](http://www.linkedin.com/profile/view?id=16747505&trk=tab_pro)
 ## Other Open Source Projects in Use
-![Hbase](http://hbase.apache.org/images/hbase_logo.png)
+  * ![Hbase](http://hbase.apache.org/images/hbase_logo.png)
 
-[HBase](http://hbase.apache.org/)
+    [HBase](http://hbase.apache.org/) - connect to the hbase.
+  * [Miroba Controls](http://microba.sourceforge.net/) - date time picker for editing the dates.
+  * [Google Gson](http://code.google.com/p/google-gson/) - JSON formatting in JSON editor.
