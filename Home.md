@@ -16,4 +16,5 @@ Please head to the [releases] (https://github.com/NiceSystems/hrider/wiki/The-hr
 ### 9 December, 2012: Release 1.0.0.0 available
 The initial release of the h-rider is now available at [releases] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases) page.
 ## Sponsors
-![NICE](http://www.nice.com/sites/all/themes/nice/logo.png) NICE Systems.ltd
+![NICE](http://www.nice.com/sites/all/themes/nice/logo.png) 
+[NICE Systems.ltd](http://www.nice.com/)
