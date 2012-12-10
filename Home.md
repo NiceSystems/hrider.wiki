@@ -17,4 +17,5 @@ Please head to the [releases] (https://github.com/NiceSystems/hrider/wiki/The-hr
 The initial release of the h-rider is now available at [releases] (https://github.com/NiceSystems/hrider/wiki/The-hrider-releases) page.
 ## Sponsors
 ![NICE](http://www.nice.com/sites/all/themes/nice/logo.png) 
-[NICE Systems.ltd](http://www.nice.com/)
+
+[NICE Systems](http://www.nice.com/) (NASDAQ: NICE), is the worldwide leader of intent-based solutions that capture and analyze interactions and transactions, realize intent, and extract and leverage insights to deliver impact in real time.
