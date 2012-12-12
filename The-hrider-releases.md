@@ -1,6 +1,7 @@
 * [Download] (#Download)
 * [News] (#News)
    * [9 December, 2012: Release 1.0.0.0 available] (#9 December, 2012: Release 1.0.0.0 available)
+   * [12 December, 2012: Release 1.0.0.1 available] (#12 December, 2012: Release 1.0.0.1 available)
 
 ----
 # Download
@@ -9,3 +10,5 @@
 # News
 ### 9 December, 2012: Release 1.0.0.0 available
 [Click here to download] (https://github.com/downloads/NiceSystems/hrider/h-rider-1.0.0.0.jar).
+### 12 December, 2012: Release 1.0.0.1 available
+[Click here to download] (https://raw.github.com/NiceSystems/hrider/master/releases/h-rider-1.0.0.1.zip).
