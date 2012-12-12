@@ -56,6 +56,7 @@ The application supports the following functionality:
   * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
   * ![Unselect rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/unselect.png) - click on this button to uncheck all columns except the 'key'.
 * _Data population_ 
+  * ![Jump](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/jump.png) - click on this button to jump to a specific row number.
   * ![Populate rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/populate.png) - click on this button to populate the rows with the checked columns.
   * ![Scan rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/search.png) - click on this button to perform a scan on the selected table. The 'Search' dialog will be open:
 
