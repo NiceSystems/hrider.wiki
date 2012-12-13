@@ -78,6 +78,8 @@ The application supports the following functionality:
           * Not equal
           * Greater or equal
           * Greater
+          * Is null
+          * Is not null
 
     **Note: it is important to select the correct type for the keys (if they are not empty) and the word in order for the scan to succeed. The default type is 'String'.**
 * _Pagination_
