@@ -6,9 +6,9 @@ The h-rider is a UI application created to provide an easier way to view or mani
 ## Getting started
 To get started, begin here:
 
-1. [Learn about] (https://github.com/NiceSystems/hrider/wiki/Manual) h-rider by reading the manual.
+1. [Learn about](https://github.com/NiceSystems/hrider/wiki/Manual) h-rider by reading the manual.
 
-2. [Download] (https://github.com/NiceSystems/hrider/wiki/Releases) h-rider from the release page.
+2. [Download latest](http://bit.ly/SgSr7j) release of h-rider.
 
 ## News
 ### 13 December, 2012: Release 1.0.0.2 available
