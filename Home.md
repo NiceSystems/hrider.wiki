@@ -11,6 +11,11 @@ To get started, begin here:
 2. [Download latest](http://bit.ly/SgSr7j) release of h-rider.
 
 ## News
+### 20 December, 2012: Release 1.0.1.0 available
+Issues fixed: [#3](https://github.com/NiceSystems/hrider/issues/3)
+[Download - h-rider-1.0.1.0-hbase-0.90.4](http://bit.ly/R6IOGI).
+[Download - h-rider-1.0.1.0-hbase-0.92.1-cdh4.1.2-hadoop-2.0.0-cdh4.1.2](http://bit.ly/U0k28k).
+[Download - h-rider-1.0.1.0-hbase-0.94.1-hadoop-1.0.3](http://bit.ly/UTaMEc).
 ### 13 December, 2012: Release 1.0.0.2 available
 Issues fixed: [#5](https://github.com/NiceSystems/hrider/issues/5), [#8](https://github.com/NiceSystems/hrider/issues/8), [#9](https://github.com/NiceSystems/hrider/issues/9). [Download](http://bit.ly/SgSr7j). 
 ### 12 December, 2012: Release 1.0.0.1 available
