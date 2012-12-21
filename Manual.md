@@ -1,5 +1,5 @@
 ## Overview
-The h-rider is an hbase UI browser that provides an easier way to view or manipulate the data saved in the - HBase™ - distributed database that supports structured data storage for large tables.
+The h-rider is an hbase UI browser that provides an easier way to view or manipulate the data saved in the - [HBase™](http://hbase.apache.org/) - distributed database that supports structured data storage for large tables.
 
 ## Features
 * Connect to multiple hbase clusters
