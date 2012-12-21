@@ -58,11 +58,12 @@ The application supports the following functionality:
 
     ![Export table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/exportTable.png)
 
-    Provide a path to the file, a delimiter to be used to separate the columns and click 'Export' to export the table to the file or click 'Export with Query' to export only part of the table that meets the requirement defined by the query.
+    Provide a path to the file, a delimiter to be used to separate the columns and click 'Export' to export the whole table to the file or click 'Export with Query' to export only part of the table that meets the requirement defined by the query.
   * ![Import table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-import.png) - click on this button to import table from the file.
 
     ![Import table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/importTable.png)
 
+    Provide a table name, a path to the file that contains the data, a delimiter to be used to separate the data into the columns, the column types to be used to convert the data and then click 'Import' to import the data to the table.
 * _Columns management toolbar_
   * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
   * ![Unselect rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/unselect.png) - click on this button to uncheck all columns except the 'key'.
