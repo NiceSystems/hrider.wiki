@@ -6,11 +6,13 @@ The h-rider is a user interface application created to provide an easier way to 
 * Tables manipulation
   * Add/Remove/Truncate/View table.
   * Copy/Paste table on the same cluster or between clusters.
+  * Import/Export table from/to the file.
 
   **Note: the copy/paste operation is performed by coping row by row so coping large tables can take a lot of time.**
 * Rows manipulation
   * Add/Remove/Edit/View rows
   * Copy/Paste rows between tables from same or different clusters.
+  * Open rows in the external viewer such as Excel.
 * Pagination
 * Data types:
   * String
@@ -52,6 +54,8 @@ The application supports the following functionality:
   * ![Truncate table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/truncate-table.png) - click on this button to truncate selected tables.
   * ![Copy table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-copy.png) - click on this button to copy selected table to the clipboard.
   * ![Paste table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-paste.png) - click on this button to paste table from the clipboard.
+  * ![Export table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-export.png) - click on this button to export table to the file. 
+  * ![Import table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-import.png) - click on this button to import table from the file.
 * _Columns management toolbar_
   * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
   * ![Unselect rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/unselect.png) - click on this button to uncheck all columns except the 'key'.
