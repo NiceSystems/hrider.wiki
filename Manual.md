@@ -55,7 +55,13 @@ The application supports the following functionality:
   * ![Copy table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-copy.png) - click on this button to copy selected table to the clipboard.
   * ![Paste table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-paste.png) - click on this button to paste table from the clipboard.
   * ![Export table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-export.png) - click on this button to export table to the file. 
+
+    ![Export table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/exportTable.png)
+
   * ![Import table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-import.png) - click on this button to import table from the file.
+
+    ![Import table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/importTable.png)
+
 * _Columns management toolbar_
   * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
   * ![Unselect rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/unselect.png) - click on this button to uncheck all columns except the 'key'.
