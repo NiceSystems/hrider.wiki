@@ -103,6 +103,7 @@ The application supports the following functionality:
   * ![Prev](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/prev.png) - click on this button to populate previously loaded batch of rows.
   * ![Next](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/next.png) - click on this button to populate next batch of rows.
 * _Rows management toolbar_
+  * ![Open rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/viewer.png) - click on this button to open the rows in the external viewer such as Excel.
   * ![Add row](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add.png) - click on this button to add a new row. The 'Add new row' dialog will be shown:
 
   ![Add row dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addRow.png)
