@@ -41,7 +41,9 @@ The h-rider is an hbase UI browser that provides an easier way to view or manipu
 
 The application supports the following functionality:
 * _Connect to a cluster_ - click on the link to open a connection dialog.
-* _Filter tables_ - write any word in the text box on the right side of the 'Tables' label to filter tables that does not contain it or click on the ![filter](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/filter.png) button to define more complex filters.
+* _Filter tables_ - write any word in the text box on the right side of the 'Tables' label to filter tables that does not contain it or click the ![filter](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/filter.png) button to define more complex filters.
+  ![Define filters](https://raw.github.com/NiceSystems/hrider/master/documentation/images/filters.png)
+
 * _Filter columns_ - write any word in the text box on the right side of the 'Columns' label. Only columns that contain the word will remain in the list.
 * _Tables management toolbar_
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
