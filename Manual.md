@@ -47,9 +47,9 @@ The application supports the following functionality:
 
   This window allows you to define multiple filters. The bottom left list contains the original data to be filtered and the bottom right list shows the filtered data after the filter is manually applied.
   * Test - click on this button to test your filter. Check the filtered data list to see if the filter works as expected.
-  * Add - click on this button to add/append the filter to the equation.
-  * Clear - click on this button to delete the current equation.
-  * Test - click on this button to test the equation.
+  * Add - click on this button to add filter to the filters list.
+  * Remove - click on this button to delete selected filter from the filters list.
+  * Test - click on this button to test the selected filter.
 * _Filter columns_ - write any word in the text box on the right side of the 'Columns' label to filter columns that do not contain it or click the ![filter](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/filter.png) button to define more complex filters by utilizing regular expressions.
 * _Tables management toolbar_
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
