@@ -42,8 +42,8 @@ The h-rider is an hbase UI browser that provides an easier way to view or manipu
 
 The application supports the following functionality:
 * _Connect to a cluster_ - click on the link to open a connection dialog.
-* _Filter tables_ - write any word or a regular expression in the text box on the right side of the 'Tables' label to filter the tables. Note: wrap your filter with ~() symbols to reverse the filter.
-* _Filter columns_ - write any word or a regular expression in the text box on the right side of the 'Columns' label to filter the columns. Note: wrap your filter with ~() symbols to reverse the filter.
+* _Filter tables_ - write any word or a regular expression in the text box on the right side of the 'Tables' label to filter the tables. Note: wrap your filter with ~() symbols to reverse it.
+* _Filter columns_ - write any word or a regular expression in the text box on the right side of the 'Columns' label to filter the columns. Note: wrap your filter with ~() symbols to reverse it.
 * _Tables management toolbar_
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
   * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The 'Add new table' dialog will be shown:
