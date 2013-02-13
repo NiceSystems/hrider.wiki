@@ -16,6 +16,7 @@ The h-rider is an hbase UI browser that provides an easier way to view or manipu
 * Pagination
 * Data types:
   * String
+  * BinaryString
   * Integer
   * Long
   * Float
@@ -41,16 +42,8 @@ The h-rider is an hbase UI browser that provides an easier way to view or manipu
 
 The application supports the following functionality:
 * _Connect to a cluster_ - click on the link to open a connection dialog.
-* _Filter tables_ - write any word in the text box on the right side of the 'Tables' label to filter tables that do not contain it or click the ![filter](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/filter.png) button to define more complex filters by utilizing regular expressions. Note: wrap your filter with ~() symbols to exclude matched names.
-
-  ![Define filters](https://raw.github.com/NiceSystems/hrider/master/documentation/images/filters.png)
-
-  This window allows you to define multiple filters. The bottom left list contains the original data to be filtered and the bottom right list shows the filtered data after the filter is manually applied.
-  * Test - click on this button to test your filter. Check the filtered data list to see if the filter works as expected.
-  * Add - click on this button to add filter to the filters list.
-  * Remove - click on this button to delete selected filter from the filters list.
-  * Test - click on this button to test the selected filter.
-* _Filter columns_ - write any word in the text box on the right side of the 'Columns' label to filter columns that do not contain it or click the ![filter](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/filter.png) button to define more complex filters by utilizing regular expressions.
+* _Filter tables_ - write any word or a regular expression in the text box on the right side of the 'Tables' label to filter the tables. Note: wrap your filter with ~() symbols to reverse the filter.
+* _Filter columns_ - write any word or a regular expression in the text box on the right side of the 'Columns' label to filter the columns. Note: wrap your filter with ~() symbols to reverse the filter.
 * _Tables management toolbar_
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
   * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The 'Add new table' dialog will be shown:
