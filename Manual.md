@@ -7,6 +7,7 @@ The h-rider is an hbase UI browser that provides an easier way to view or manipu
   * Add/Remove/Truncate/View table.
   * Copy/Paste table on the same cluster or between clusters.
   * Import/Export table from/to the file.
+  * Update table/column family metadata.
 
   **Note: the copy/paste operation is performed by coping row by row so coping large tables can take a lot of time.**
 * Rows manipulation
@@ -23,7 +24,8 @@ The h-rider is an hbase UI browser that provides an easier way to view or manipu
   * Double
   * Boolean
   * Short
-  * DateTime
+  * DateAsString
+  * DateAsLong
   * Json
   * Xml
 * Scan
@@ -46,11 +48,12 @@ The application supports the following functionality:
 * _Filter columns_ - write any word or a regular expression in the text box on the right side of the 'Columns' label to filter the columns. Note: wrap your filter with ~() symbols to reverse it.
 * _Tables management toolbar_
   * ![Refresh](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/refresh.png) - click on this button to reload a list of tables.
-  * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The 'Add new table' dialog will be shown:
+  * ![Add table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/add-table.png) - click on this button to add a new table to the cluster. The 'Create table' dialog will be shown:
 
     ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addTable.png)
 
-    Provide a table name and column family and then click 'OK'.
+    Provide a table name, column family and then click 'OK'.
+    ![Add column family](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/addColumn.png)
   * ![Delete table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete-table.png) - click on this button to delete selected tables from the cluster.
   * ![Truncate table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/truncate-table.png) - click on this button to truncate selected tables.
   * ![Copy table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-copy.png) - click on this button to copy selected table to the clipboard.
