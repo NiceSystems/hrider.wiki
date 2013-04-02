@@ -75,8 +75,7 @@ The application supports the following functionality:
     Provide a table name, a path to the file that contains the data, a delimiter to be used to separate the data into the columns, the column types to be used to convert the data and then click 'Import' to import the data to the table.
 
   **Note: in case the file contains millions of rows the whole process will take time and probably you need to consider to perform the import with the built-in hbase scripts**
-
-* ![Table metadata](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-metadata.png) - click on this button to see/update table metadata.
+  * ![Table metadata](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-metadata.png) - click on this button to see/update table metadata.
 
 * _Columns management toolbar_
   * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
