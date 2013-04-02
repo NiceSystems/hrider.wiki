@@ -53,7 +53,9 @@ The application supports the following functionality:
     ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addTable.png)
 
     Provide a table name, column family and then click 'OK'.
-    ![Add column family](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addColumn.png)
+
+    ![Add column family](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addColumnFamily.png)
+    
   * ![Delete table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/delete-table.png) - click on this button to delete selected tables from the cluster.
   * ![Truncate table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/truncate-table.png) - click on this button to truncate selected tables.
   * ![Copy table](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/db-copy.png) - click on this button to copy selected table to the clipboard.
