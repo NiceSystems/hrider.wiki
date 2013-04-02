@@ -52,7 +52,7 @@ The application supports the following functionality:
 
     ![Add table dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addTable.png)
 
-    Provide a table name, column family and then click 'OK'.
+    Provide a table name, column family and then click 'OK'. You can change default values for both table and column family metadata.
 
     ![Add column family](https://raw.github.com/NiceSystems/hrider/master/documentation/images/addColumnFamily.png)
     
