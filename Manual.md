@@ -28,6 +28,7 @@ The h-rider is an hbase UI browser that provides an easier way to view or manipu
   * DateAsLong
   * Json
   * Xml
+  * **Custom**
 * Scan
 
 ## Connect to the hbase cluster
