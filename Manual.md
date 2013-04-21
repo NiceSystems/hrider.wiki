@@ -90,6 +90,8 @@ The application supports the following functionality:
 
     ![Type converter dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/typeConverterDialog.png)
 
+    Provide meaningful name for the type converter and implement two methods: byte[] to String, String to byte[].
+
 * _Data population_ 
   * ![Jump](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/jump.png) - click on this button to jump to a specific row number. **Note: the current implementation is straight forward; the simple count is performed until the required row number is achieved.**
   * ![Populate rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/populate.png) - click on this button to populate the rows with the checked columns.
