@@ -84,9 +84,12 @@ The application supports the following functionality:
   * ![Select rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/select.png) - click on this button to check all columns. Only checked columns will be populated with the data.
   * ![Unselect rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/unselect.png) - click on this button to uncheck all columns except the 'key'.
 * _Custom Types_
-  * ![Jump](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/addConverter.png) - click on this button to add new type converter.
-  * ![Jump](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/editConverter.png) - click on this button to edit currently selected type converter.
-  * ![Jump](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/deleteConverter.png) - click on this button to delete currently selected type converter.
+  * ![Add](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/addConverter.png) - click on this button to add new type converter.
+  * ![Edit](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/editConverter.png) - click on this button to edit currently selected type converter.
+  * ![Delete](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/deleteConverter.png) - click on this button to delete currently selected type converter.
+
+    ![Type converter dialog](https://raw.github.com/NiceSystems/hrider/master/documentation/images/typeConverterDialog.png)
+
 * _Data population_ 
   * ![Jump](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/jump.png) - click on this button to jump to a specific row number. **Note: the current implementation is straight forward; the simple count is performed until the required row number is achieved.**
   * ![Populate rows](https://raw.github.com/NiceSystems/hrider/master/src/main/resources/images/populate.png) - click on this button to populate the rows with the checked columns.
