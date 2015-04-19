@@ -13,6 +13,15 @@ To get started, begin here:
 3. If you have any problems read the [FAQ](https://github.com/NiceSystems/hrider/wiki/FAQ) first.
 
 ## News
+
+## News
+### 08 March, 2015: Release 1.0.8.4 available
+Issues fixed: [#55](https://github.com/NiceSystems/hrider/issues/55)
+
+[Download for hbase 0.94.1 - with dependencies](http://bit.ly/1GeG3sl).
+
+[Download for hbase 0.94.1 - without dependencies](http://bit.ly/1DYh22p).
+
 ### 27 April, 2014: Release 1.0.8.3 available
 Issues fixed: improved custom type converters framework & some minor bug fixes
 
@@ -113,6 +122,9 @@ The initial release of the h-rider is now available. [Download](https://github.c
 [NICE Systems](http://www.nice.com/) (NASDAQ: NICE), is the worldwide leader of intent-based solutions that capture and analyze interactions and transactions, realize intent, and extract and leverage insights to deliver impact in real time.
 ## Contributors
 [Igor Cher](http://www.linkedin.com/profile/view?id=16747505&trk=tab_pro)
+
+[Lior Hadaya] (https://il.linkedin.com/pub/lior-hadaya/47/546/206)
+
 ## Open Source Projects in Use
   * [Apache HBase™](http://hbase.apache.org/) - hbase client API.
   * [Microba Controls](http://microba.sourceforge.net/) - date time picker.
